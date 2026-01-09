@@ -1,0 +1,5 @@
+tensorflow>=2.19.0
+tensorflow-datasets
+scikit-learn
+matplotlib
+numpy<2.0.0

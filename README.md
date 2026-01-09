@@ -11,6 +11,10 @@ This repository implements and compares two approaches to text classification us
 
 The code provides a complete experimental framework for training, evaluation, and error analysis with automatic confusion matrix visualization.
 
+## Research Paper
+
+The full research paper describing this work is available in [`paper/research_paper.pdf`](paper/research_paper.pdf).
+
 ## Key Features
 
 - **Residual Boosting Implementation**: Trains an ensemble of weak transformer models using gradient boosting principles, where each model learns to predict the residual errors of the ensemble
